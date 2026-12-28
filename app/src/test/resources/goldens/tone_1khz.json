@@ -1,0 +1,150 @@
+{
+  "source": "goldens/tone_1khz.wav",
+  "duration": 1.0,
+  "sr": 16000,
+  "floor_dbfs": -8.55,
+  "overall_dbfs": -9.03,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [
+    {
+      "index": 0,
+      "start": 0.0,
+      "end": 0.128,
+      "duration": 0.128,
+      "z": 287.16,
+      "band_hz": [
+        20,
+        7800
+      ],
+      "scale_s": 0.06,
+      "snr_db": 8.34,
+      "rms_dbfs": -9.03,
+      "peak_dbfs": -6.02,
+      "crest_db": 3.01,
+      "hf_lf_ratio_db": -24.32,
+      "centroid_hz": 987.9,
+      "rolloff85_hz": 1046.9,
+      "flatness": 0.0046,
+      "spread_octaves": 0.23,
+      "broadband": 0.288,
+      "attack_ms": 0.0,
+      "decay_t60_ms": 6201.1,
+      "drr_proxy_db": -2.02,
+      "distance_score": 0.378,
+      "distance_verdict": "mid",
+      "subscores": {
+        "tone": 0.811,
+        "drr": 0.281,
+        "level": 0.0,
+        "decay": 1.0,
+        "attack": 0.0
+      },
+      "weights": {
+        "tone": 0.129,
+        "drr": 0.317,
+        "level": 0.237,
+        "decay": 0.185,
+        "attack": 0.132
+      },
+      "identified_from": "raw",
+      "tags": [
+        {
+          "label": "Beep, bleep",
+          "score": 0.9285
+        },
+        {
+          "label": "Telephone",
+          "score": 0.1608
+        },
+        {
+          "label": "Alarm",
+          "score": 0.0558
+        },
+        {
+          "label": "Sound effect",
+          "score": 0.0426
+        },
+        {
+          "label": "Dial tone",
+          "score": 0.0376
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "start": 0.912,
+      "end": 1.008,
+      "duration": 0.096,
+      "z": 137.02,
+      "band_hz": [
+        20,
+        7800
+      ],
+      "scale_s": 0.06,
+      "snr_db": 6.71,
+      "rms_dbfs": -9.03,
+      "peak_dbfs": -6.02,
+      "crest_db": 3.01,
+      "hf_lf_ratio_db": -26.29,
+      "centroid_hz": 983.6,
+      "rolloff85_hz": 1031.2,
+      "flatness": 0.0038,
+      "spread_octaves": 0.216,
+      "broadband": 0.27,
+      "attack_ms": 324.0,
+      "decay_t60_ms": 0.0,
+      "drr_proxy_db": 89.73,
+      "distance_score": 0.24,
+      "distance_verdict": "near",
+      "subscores": {
+        "tone": 0.876,
+        "drr": 0.0,
+        "level": 0.0,
+        "decay": 0.0,
+        "attack": 1.0
+      },
+      "weights": {
+        "tone": 0.122,
+        "drr": 0.319,
+        "level": 0.239,
+        "decay": 0.186,
+        "attack": 0.133
+      },
+      "identified_from": "raw",
+      "tags": [
+        {
+          "label": "Beep, bleep",
+          "score": 0.9183
+        },
+        {
+          "label": "Sound effect",
+          "score": 0.0802
+        },
+        {
+          "label": "Telephone",
+          "score": 0.0599
+        },
+        {
+          "label": "Alarm",
+          "score": 0.0461
+        },
+        {
+          "label": "Ringtone",
+          "score": 0.0193
+        }
+      ]
+    }
+  ],
+  "clips": {
+    "0": [
+      0,
+      6048
+    ],
+    "1": [
+      10592,
+      16000
+    ]
+  }
+}

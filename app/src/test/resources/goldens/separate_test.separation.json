@@ -1,0 +1,126 @@
+{
+  "hpss": {
+    "harmonic_dbfs": -14.764436996815478,
+    "percussive_dbfs": -34.70446216681348,
+    "harmonic_tags": [
+      {
+        "label": "Sine wave",
+        "score": 0.8203788002332052,
+        "score_max": 0.9695520997047424
+      },
+      {
+        "label": "Chirp tone",
+        "score": 0.4582101032137871,
+        "score_max": 0.6969851851463318
+      },
+      {
+        "label": "Tuning fork",
+        "score": 0.35284584760665894,
+        "score_max": 0.6789490580558777
+      }
+    ],
+    "percussive_tags": [
+      {
+        "label": "Pour",
+        "score": 0.2898394390940666,
+        "score_max": 0.7464521527290344
+      },
+      {
+        "label": "Liquid",
+        "score": 0.2871112177769343,
+        "score_max": 0.5326005220413208
+      },
+      {
+        "label": "Trickle, dribble",
+        "score": 0.23423926532268524,
+        "score_max": 0.6286822557449341
+      }
+    ]
+  },
+  "nmf": [
+    {
+      "component": 0,
+      "dbfs": -17.35588387037192,
+      "tags": [
+        {
+          "label": "Singing bowl",
+          "score": 0.5946021179358164,
+          "score_max": 0.9303810596466064
+        },
+        {
+          "label": "Tuning fork",
+          "score": 0.26064495493968326,
+          "score_max": 0.4751628041267395
+        },
+        {
+          "label": "Bell",
+          "score": 0.2156378055612246,
+          "score_max": 0.34509533643722534
+        }
+      ]
+    },
+    {
+      "component": 1,
+      "dbfs": -28.9750917274112,
+      "tags": [
+        {
+          "label": "Hum",
+          "score": 0.24787102391322455,
+          "score_max": 0.7121851444244385
+        },
+        {
+          "label": "Mains hum",
+          "score": 0.2345578595995903,
+          "score_max": 0.8522003293037415
+        },
+        {
+          "label": "Music",
+          "score": 0.08231630176305771,
+          "score_max": 0.5584374070167542
+        }
+      ]
+    },
+    {
+      "component": 2,
+      "dbfs": -32.052928835958255,
+      "tags": [
+        {
+          "label": "Music",
+          "score": 0.30596696585416794,
+          "score_max": 0.6860011219978333
+        },
+        {
+          "label": "Singing bowl",
+          "score": 0.2979669397075971,
+          "score_max": 0.7066349983215332
+        },
+        {
+          "label": "Tuning fork",
+          "score": 0.1772745450337728,
+          "score_max": 0.8063075542449951
+        }
+      ]
+    },
+    {
+      "component": 3,
+      "dbfs": -32.91701822703784,
+      "tags": [
+        {
+          "label": "Music",
+          "score": 0.5944729050000509,
+          "score_max": 0.940455436706543
+        },
+        {
+          "label": "Musical instrument",
+          "score": 0.05344609419504801,
+          "score_max": 0.10852649807929993
+        },
+        {
+          "label": "Percussion",
+          "score": 0.046704997618993126,
+          "score_max": 0.09549027681350708
+        }
+      ]
+    }
+  ]
+}

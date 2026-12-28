@@ -1,0 +1,150 @@
+{
+  "source": "goldens/knock_event.wav",
+  "duration": 5.0,
+  "sr": 16000,
+  "floor_dbfs": -32.75,
+  "overall_dbfs": -32.82,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [
+    {
+      "index": 0,
+      "start": 1.968,
+      "end": 2.096,
+      "duration": 0.128,
+      "z": 2602.9,
+      "band_hz": [
+        4000,
+        7800
+      ],
+      "scale_s": 0.06,
+      "snr_db": 19.36,
+      "rms_dbfs": -28.89,
+      "peak_dbfs": -8.25,
+      "crest_db": 20.64,
+      "hf_lf_ratio_db": 7.88,
+      "centroid_hz": 3742.3,
+      "rolloff85_hz": 6812.5,
+      "flatness": 0.7504,
+      "spread_octaves": 0.737,
+      "broadband": 0.921,
+      "attack_ms": 12.0,
+      "decay_t60_ms": 497.7,
+      "drr_proxy_db": 2.44,
+      "distance_score": 0.087,
+      "distance_verdict": "near",
+      "subscores": {
+        "tone": 0.0,
+        "drr": 0.102,
+        "level": 0.097,
+        "decay": 0.258,
+        "attack": 0.061
+      },
+      "weights": {
+        "tone": 0.322,
+        "drr": 0.247,
+        "level": 0.185,
+        "decay": 0.144,
+        "attack": 0.103
+      },
+      "identified_from": "enhanced",
+      "tags": [
+        {
+          "label": "Cap gun",
+          "score": 0.6007
+        },
+        {
+          "label": "Gunshot, gunfire",
+          "score": 0.513
+        },
+        {
+          "label": "Explosion",
+          "score": 0.3959
+        },
+        {
+          "label": "Arrow",
+          "score": 0.0514
+        },
+        {
+          "label": "Whack, thwack",
+          "score": 0.0481
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "start": 1.28,
+      "end": 1.424,
+      "duration": 0.144,
+      "z": 661.09,
+      "band_hz": [
+        900,
+        2500
+      ],
+      "scale_s": 0.06,
+      "snr_db": 0.62,
+      "rms_dbfs": -34.73,
+      "peak_dbfs": -23.17,
+      "crest_db": 11.55,
+      "hf_lf_ratio_db": -0.6,
+      "centroid_hz": 1409.0,
+      "rolloff85_hz": 3031.2,
+      "flatness": 0.0467,
+      "spread_octaves": 1.194,
+      "broadband": 1.0,
+      "attack_ms": 588.0,
+      "decay_t60_ms": 632.6,
+      "drr_proxy_db": 3.22,
+      "distance_score": 0.218,
+      "distance_verdict": "near",
+      "subscores": {
+        "tone": 0.02,
+        "drr": 0.071,
+        "level": 0.243,
+        "decay": 0.358,
+        "attack": 1.0
+      },
+      "weights": {
+        "tone": 0.34,
+        "drr": 0.24,
+        "level": 0.18,
+        "decay": 0.14,
+        "attack": 0.1
+      },
+      "identified_from": "raw",
+      "tags": [
+        {
+          "label": "Pink noise",
+          "score": 0.3354
+        },
+        {
+          "label": "Waterfall",
+          "score": 0.3028
+        },
+        {
+          "label": "Water",
+          "score": 0.233
+        },
+        {
+          "label": "Wind",
+          "score": 0.1654
+        },
+        {
+          "label": "Ocean",
+          "score": 0.1163
+        }
+      ]
+    }
+  ],
+  "clips": {
+    "0": [
+      27488,
+      37536
+    ],
+    "1": [
+      16480,
+      26784
+    ]
+  }
+}

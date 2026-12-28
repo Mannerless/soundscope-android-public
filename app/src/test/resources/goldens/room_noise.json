@@ -1,0 +1,12 @@
+{
+  "source": "goldens/room_noise.wav",
+  "duration": 3.0,
+  "sr": 16000,
+  "floor_dbfs": -25.2,
+  "overall_dbfs": -25.84,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [],
+  "clips": {}
+}

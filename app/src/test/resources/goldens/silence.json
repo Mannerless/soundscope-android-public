@@ -1,0 +1,12 @@
+{
+  "source": "goldens/silence.wav",
+  "duration": 1.0,
+  "sr": 16000,
+  "floor_dbfs": -120.0,
+  "overall_dbfs": -240.0,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [],
+  "clips": {}
+}

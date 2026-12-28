@@ -1,0 +1,150 @@
+{
+  "source": "goldens/distant_knock.wav",
+  "duration": 5.0,
+  "sr": 16000,
+  "floor_dbfs": -32.76,
+  "overall_dbfs": -33.1,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [
+    {
+      "index": 0,
+      "start": 1.984,
+      "end": 2.112,
+      "duration": 0.128,
+      "z": 705.94,
+      "band_hz": [
+        900,
+        2500
+      ],
+      "scale_s": 0.06,
+      "snr_db": 15.87,
+      "rms_dbfs": -29.96,
+      "peak_dbfs": -13.36,
+      "crest_db": 16.6,
+      "hf_lf_ratio_db": -11.35,
+      "centroid_hz": 866.7,
+      "rolloff85_hz": 1484.4,
+      "flatness": 0.0074,
+      "spread_octaves": 0.828,
+      "broadband": 1.0,
+      "attack_ms": 44.0,
+      "decay_t60_ms": 497.8,
+      "drr_proxy_db": 1.45,
+      "distance_score": 0.255,
+      "distance_verdict": "near",
+      "subscores": {
+        "tone": 0.378,
+        "drr": 0.142,
+        "level": 0.124,
+        "decay": 0.258,
+        "attack": 0.339
+      },
+      "weights": {
+        "tone": 0.34,
+        "drr": 0.24,
+        "level": 0.18,
+        "decay": 0.14,
+        "attack": 0.1
+      },
+      "identified_from": "enhanced",
+      "tags": [
+        {
+          "label": "Animal",
+          "score": 0.3573
+        },
+        {
+          "label": "Domestic animals, pets",
+          "score": 0.3221
+        },
+        {
+          "label": "Dog",
+          "score": 0.3166
+        },
+        {
+          "label": "Bark",
+          "score": 0.2358
+        },
+        {
+          "label": "Bow-wow",
+          "score": 0.1304
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "start": 1.28,
+      "end": 1.408,
+      "duration": 0.128,
+      "z": 180.07,
+      "band_hz": [
+        900,
+        2500
+      ],
+      "scale_s": 0.06,
+      "snr_db": 0.79,
+      "rms_dbfs": -34.76,
+      "peak_dbfs": -23.17,
+      "crest_db": 11.59,
+      "hf_lf_ratio_db": -0.54,
+      "centroid_hz": 1483.7,
+      "rolloff85_hz": 3187.5,
+      "flatness": 0.0428,
+      "spread_octaves": 1.174,
+      "broadband": 1.0,
+      "attack_ms": 588.0,
+      "decay_t60_ms": 1095.2,
+      "drr_proxy_db": 6.34,
+      "distance_score": 0.248,
+      "distance_verdict": "near",
+      "subscores": {
+        "tone": 0.018,
+        "drr": 0.0,
+        "level": 0.244,
+        "decay": 0.7,
+        "attack": 1.0
+      },
+      "weights": {
+        "tone": 0.34,
+        "drr": 0.24,
+        "level": 0.18,
+        "decay": 0.14,
+        "attack": 0.1
+      },
+      "identified_from": "raw",
+      "tags": [
+        {
+          "label": "Pink noise",
+          "score": 0.3712
+        },
+        {
+          "label": "Waterfall",
+          "score": 0.3173
+        },
+        {
+          "label": "Water",
+          "score": 0.2873
+        },
+        {
+          "label": "Wind",
+          "score": 0.1639
+        },
+        {
+          "label": "Rain",
+          "score": 0.1613
+        }
+      ]
+    }
+  ],
+  "clips": {
+    "0": [
+      27744,
+      37792
+    ],
+    "1": [
+      16480,
+      26528
+    ]
+  }
+}

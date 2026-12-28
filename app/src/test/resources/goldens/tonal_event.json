@@ -1,0 +1,82 @@
+{
+  "source": "goldens/tonal_event.wav",
+  "duration": 5.0,
+  "sr": 16000,
+  "floor_dbfs": -33.97,
+  "overall_dbfs": -30.29,
+  "noise_reduction_db": 22.0,
+  "sensitivity": "high",
+  "z_on": 4.5,
+  "events": [
+    {
+      "index": 0,
+      "start": 1.904,
+      "end": 2.304,
+      "duration": 0.4,
+      "z": 951.09,
+      "band_hz": [
+        400,
+        1200
+      ],
+      "scale_s": 0.4,
+      "snr_db": 15.82,
+      "rms_dbfs": -25.63,
+      "peak_dbfs": -15.86,
+      "crest_db": 9.77,
+      "hf_lf_ratio_db": -21.76,
+      "centroid_hz": 596.3,
+      "rolloff85_hz": 1000.0,
+      "flatness": 0.0126,
+      "spread_octaves": 0.758,
+      "broadband": 0.948,
+      "attack_ms": 340.0,
+      "decay_t60_ms": 710.4,
+      "drr_proxy_db": -9.11,
+      "distance_score": 0.54,
+      "distance_verdict": "mid",
+      "subscores": {
+        "tone": 0.725,
+        "drr": 0.564,
+        "level": 0.016,
+        "decay": 0.415,
+        "attack": 1.0
+      },
+      "weights": {
+        "tone": 0.328,
+        "drr": 0.244,
+        "level": 0.183,
+        "decay": 0.143,
+        "attack": 0.102
+      },
+      "identified_from": "enhanced",
+      "tags": [
+        {
+          "label": "Singing bowl",
+          "score": 0.3389
+        },
+        {
+          "label": "Musical instrument",
+          "score": 0.2888
+        },
+        {
+          "label": "Music",
+          "score": 0.1323
+        },
+        {
+          "label": "Wind instrument, woodwind instrument",
+          "score": 0.067
+        },
+        {
+          "label": "Alarm",
+          "score": 0.041
+        }
+      ]
+    }
+  ],
+  "clips": {
+    "0": [
+      26464,
+      40864
+    ]
+  }
+}
